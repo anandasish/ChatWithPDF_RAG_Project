@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-Content \"C:\\\\Users\\\\anand\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-anand-OneDrive-Projects-ChatWithPDF-RAG-Project\\\\253e38c6-2690-4507-9fd3-3ac62f1f8ef9\\\\tasks\\\\bjzf2649o.output\" -Wait)",
+      "Bash(Select-String -Pattern \"Local URL|Network URL|Error|error\")",
+      "Bash(Get-Content \"C:\\\\Users\\\\anand\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-anand-OneDrive-Projects-ChatWithPDF-RAG-Project\\\\253e38c6-2690-4507-9fd3-3ac62f1f8ef9\\\\tasks\\\\b1becwvfx.output\" -Wait)",
+      "Bash(Select-String -Pattern \"Local URL|Network URL|Error|Traceback\")"
+    ]
+  }
+}

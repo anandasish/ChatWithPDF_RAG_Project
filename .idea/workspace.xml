@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e9986db7-265c-4d14-93f4-8d912f9f4a6e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.claude/settings.local.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/ChatWithPDF_RAG_Project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CLAUDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/data_level0.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/header.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/length.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/link_lists.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/data_level0.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/header.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/length.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/link_lists.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/chroma.sqlite3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/data_level0.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/header.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/length.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/link_lists.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/gen_ai_app_development_with_databases_whitepaper.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ingest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/query.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="4f994a2b-9ae9-40a6-b315-d06a4fc619c1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3DIARRYRMviJ0kWiToiwqtixDH5" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/anand/OneDrive/Projects/ChatWithPDF_RAG_Project/data",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\anand\OneDrive\Projects\ChatWithPDF_RAG_Project\data" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-024ed6589d45-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.23567.174" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e9986db7-265c-4d14-93f4-8d912f9f4a6e" name="Changes" comment="" />
+      <created>1777959204366</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777959204366</updated>
+      <workItem from="1777959206562" duration="4335000" />
+      <workItem from="1777963594809" duration="9949000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
