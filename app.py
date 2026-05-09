@@ -18,14 +18,20 @@ with st.sidebar:
     uploaded_file = st.file_uploader("Choose a PDF", type="pdf")
 
     if uploaded_file and not st.session_state.ingested:
-        with st.spinner("Ingesting document..."):
-            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
-                tmp.write(uploaded_file.read())
-                tmp_path = tmp.name
-            ingest(tmp_path)
-            os.unlink(tmp_path)
-        st.session_state.ingested = True
-        st.success("Ready! Ask your questions.")
+        file_bytes = uploaded_file.read()
+        if not file_bytes.startswith(b"%PDF"):
+            st.error("Uploaded file does not appear to be a valid PDF.")
+        else:
+            with st.spinner("Ingesting document..."):
+                with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp:
+                    tmp.write(file_bytes)
+                    tmp_path = tmp.name
+                try:
+                    ingest(tmp_path)
+                finally:
+                    os.unlink(tmp_path)
+            st.session_state.ingested = True
+            st.success("Ready! Ask your questions.")
 
     if st.session_state.ingested:
         if st.button("Upload a new document"):

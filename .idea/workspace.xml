@@ -4,34 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9986db7-265c-4d14-93f4-8d912f9f4a6e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.claude/settings.local.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/ChatWithPDF_RAG_Project.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CLAUDE.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/data_level0.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/header.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/length.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/4f3a7f5b-7ae7-43a8-b437-a37d1a7bb23f/link_lists.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/data_level0.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/header.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/length.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/5013d29e-0a0d-400c-b68c-07b29940a0f2/link_lists.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/chroma.sqlite3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/data_level0.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/header.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/length.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/chroma_db/d175095e-6313-4050-b1f4-c07c9e10b1b4/link_lists.bin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/gen_ai_app_development_with_databases_whitepaper.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ingest.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/query.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    <list default="true" id="e9986db7-265c-4d14-93f4-8d912f9f4a6e" name="Changes" comment="ChatWithPDF_RAG_Project version 1">
+      <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/query.py" beforeDir="false" afterPath="$PROJECT_DIR$/query.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,9 +23,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "anandasish"
+  }
+}]]></component>
   <component name="GithubDefaultAccount">
     <option name="defaultAccountId" value="4f994a2b-9ae9-40a6-b315-d06a4fc619c1" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/anandasish/ChatWithPDF_RAG_Project.git",
+    "accountId": "4f994a2b-9ae9-40a6-b315-d06a4fc619c1"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
@@ -102,12 +89,25 @@
       <option name="presentableId" value="Default" />
       <updated>1777959204366</updated>
       <workItem from="1777959206562" duration="4335000" />
-      <workItem from="1777963594809" duration="9949000" />
+      <workItem from="1777963594809" duration="10459000" />
     </task>
+    <task id="LOCAL-00001" summary="ChatWithPDF_RAG_Project version 1">
+      <option name="closed" value="true" />
+      <created>1778310839713</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1778310839713</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="ChatWithPDF_RAG_Project version 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="ChatWithPDF_RAG_Project version 1" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
